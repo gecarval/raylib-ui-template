@@ -25,7 +25,7 @@ You can also press **Use this template** on GitHub to create a new repository fr
 | Panel title bar / corner grip | move / scale the panel |
 | Click a slider's number | type an exact value (Enter applies, Esc cancels) |
 
-The panel shows every widget: `TabBar` pages, `Slider`, `Dropdown`, `Checkbox` and `Button`. The widgets live in an `Interface` class whose callbacks read and write a plain `Scene` struct. Replace `Scene` with your own state and keep the pattern.
+The panel shows every widget: `TabBar` pages, `Slider`, `Dropdown`, `Label`, `Checkbox` and `Button`. The widgets live in an `Interface` class whose callbacks read and write a plain `Scene` struct. Replace `Scene` with your own state and keep the pattern.
 
 ## Layout
 

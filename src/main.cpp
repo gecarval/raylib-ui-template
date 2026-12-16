@@ -6,6 +6,7 @@
 #include "Dropdown.hpp"
 #include "FlexBox.hpp"
 #include "Focus.hpp"
+#include "Label.hpp"
 #include "Slider.hpp"
 #include "TabBar.hpp"
 #include "Vector2.hpp"
@@ -69,6 +70,11 @@ class Interface {
 	}
 
 	void buildViewPage(FlexBox &page) {
+		page.add<Label>("Drag outside the panel to pan, scroll to zoom, "
+						"right-click for the menu.");
+		page.add<Label>(
+			[this] { return TextFormat("Angle: %.0f degrees", _scene.angle); },
+			240.0f);
 		page.add<Checkbox>(
 			"Show grid", [this] { return _scene.showGrid; },
 			[this](bool value) { _scene.showGrid = value; });
